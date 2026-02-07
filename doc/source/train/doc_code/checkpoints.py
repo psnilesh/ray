@@ -543,6 +543,7 @@ def train_fn(config):
             checkpoint=checkpoint,
             checkpoint_upload_mode=train.CheckpointUploadMode.ASYNC,
             checkpoint_upload_fn=wait_async_save,
+            delete_local_checkpoint_after_upload=False
         )
 
 trainer = TorchTrainer(
